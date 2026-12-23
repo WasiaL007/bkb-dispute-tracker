@@ -4,4 +4,3 @@ Dispute Tracker v9.0 — QDMS ও NPSB DMS ইস্যু, ভাউচার �
 
 index.html ব্রাউজারে খুললেই চলে। ডেটা ব্রাউজারেই থাকে।
 
-GitHub Pages চালু করবেন না।
